@@ -1,0 +1,19 @@
+{
+	"name": "ib-orcl-demo",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"bridge": "node ib-bridge.mjs",
+		"typecheck": "tsc"
+	},
+	"dependencies": {
+		"ib": "0.2.9",
+		"lightweight-charts": "^5.1.0"
+	},
+	"devDependencies": {
+		"typescript": "^5.5.4",
+		"vite": "^7.2.0"
+	}
+}
+
